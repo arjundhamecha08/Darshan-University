@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <form action="" id="form">
+            <tr>
+                <td>Enter Name: </td>
+                <td><input type="text" required id="name"></td>
+            </tr>
+            <tr>
+                <td>Enter Mobile Number: </td>
+                <td><input type="tel" required id="number"></td>
+            </tr>
+            <tr>
+                <td><input type="submit"></td>
+            </tr>
+        </form>
+    </table>
+
+    <script>
+        let form = document.getElementById("form");
+
+        let namePattern = /^[a-z A-Z]{3,25}$/;
+        let number = /^[6-9][0-9]{9}$/;
+        form.addEventListener("submit",(e)=>{
+            e.preventDefault();
+            let name = document.getElementById("name").value;
+            let mobile = document.getElementById("number").value;
+            
+            if(!(namePattern.test(name))){
+                document.write("Enter Valid name!")
+            }
+            else if(!(number.test(mobile))){
+                document.write("Enter Valid Mobile Number...!")
+            }
+            else{
+                document.write("Login successfull")
+            }
+        })
+    </script>
+</body>
+</html>
