@@ -1,0 +1,154 @@
+
+CREATE TABLE CUSTOMER_ALL (
+    ORDERID INT PRIMARY KEY,
+    CNAME VARCHAR(50),
+    PRODUCT VARCHAR(50),
+    CATEGORY VARCHAR(50),
+    AMOUNT DECIMAL(10,2),
+    ORDERYEAR INT,
+    CITY VARCHAR(50)
+);
+
+INSERT INTO CUSTOMER_ALL
+    (ORDERID, CNAME, PRODUCT, CATEGORY, AMOUNT, ORDERYEAR, CITY)
+VALUES
+    (101, 'RAHUL',  'LAPTOP', 'ELECTRONICS', 65000, 2024, 'RAJKOT'),
+    (102, 'PRIYA',  'MOBILE', 'ELECTRONICS', 25000, 2023, 'SURAT'),
+    (103, 'AMIT',   'TABLE',  'FURNITURE',   12000, 2022, 'AHMEDABAD'),
+    (104, 'NEHA',   'CHAIR',  'FURNITURE',    8000, 2024, 'BARODA'),
+    (105, 'VISHAL', 'TV',     'ELECTRONICS', 45000, 2025, 'MORBI'),
+    (106, 'RIYA',   'SOFA',   'FURNITURE',   30000, 2023, 'SURAT'),
+    (107, 'MEHUL',  'AC',     'ELECTRONICS', 40000, 2022, 'RAJKOT'),
+    (108, 'KRUNAL', 'BED',    'FURNITURE',   40000, 2025, 'JAMNAGAR');
+
+SELECT * FROM CUSTOMER_ALL
+
+-- Part A:
+
+-- 1. Display top 3 highest amount orders
+
+WITH CTE AS (
+    SELECT *,
+           DENSE_RANK() OVER (ORDER BY AMOUNT DESC) AS RN
+    FROM CUSTOMER_ALL
+)
+SELECT *
+FROM CTE
+WHERE RN <= 3;
+
+
+-- 2. Display second highest order amount
+WITH CTE AS (
+    SELECT AMOUNT,
+           DENSE_RANK() OVER (ORDER BY AMOUNT DESC) AS RN
+    FROM CUSTOMER_ALL
+)
+SELECT DISTINCT AMOUNT
+FROM CTE
+WHERE RN = 2;
+
+
+-- 3. Display customers whose order amount is greater than category average amount
+WITH CTE AS (
+    SELECT *,
+           AVG(AMOUNT) OVER (PARTITION BY CATEGORY) AS AVG_AMOUNT
+    FROM CUSTOMER_ALL
+)
+SELECT ORDERID, CNAME, PRODUCT, CATEGORY, AMOUNT
+FROM CTE
+WHERE AMOUNT > AVG_AMOUNT;
+
+
+-- 4. Display categories having average amount greater than 30000
+WITH CTE AS (
+    SELECT CATEGORY,
+           AVG(AMOUNT) AS AVG_AMOUNT
+    FROM CUSTOMER_ALL
+    GROUP BY CATEGORY
+)
+SELECT CATEGORY, AVG_AMOUNT
+FROM CTE
+WHERE AVG_AMOUNT > 30000;
+
+
+-- 5. Display highest amount order from each category
+WITH CTE AS (
+    SELECT *,
+           DENSE_RANK() OVER (
+               PARTITION BY CATEGORY
+               ORDER BY AMOUNT DESC
+           ) AS RN
+    FROM CUSTOMER_ALL
+)
+SELECT ORDERID, CNAME, PRODUCT, CATEGORY, AMOUNT
+FROM CTE
+WHERE RN = 1;
+
+
+-- 6. Display lowest amount order from each category
+WITH CTE AS (
+    SELECT *,
+           DENSE_RANK() OVER (
+               PARTITION BY CATEGORY
+               ORDER BY AMOUNT ASC
+           ) AS RN
+    FROM CUSTOMER_ALL
+)
+SELECT ORDERID, CNAME, PRODUCT, CATEGORY, AMOUNT
+FROM CTE
+WHERE RN = 1;
+
+
+-- 7. Display categories having more than 3 orders
+WITH CTE AS (
+    SELECT CATEGORY,
+           COUNT(*) AS TOTAL_ORDERS
+    FROM CUSTOMER_ALL
+    GROUP BY CATEGORY
+)
+SELECT CATEGORY, TOTAL_ORDERS
+FROM CTE
+WHERE TOTAL_ORDERS > 3;
+
+
+-- 8. Display city-wise total order amount
+WITH CTE AS (
+    SELECT CITY,
+           SUM(AMOUNT) AS TOTAL_AMOUNT
+    FROM CUSTOMER_ALL
+    GROUP BY CITY
+)
+SELECT CITY, TOTAL_AMOUNT
+FROM CTE
+ORDER BY TOTAL_AMOUNT DESC;
+
+
+-- 9. Display category having highest average order amount
+WITH CTE AS (
+    SELECT CATEGORY,
+           AVG(AMOUNT) AS AVG_AMOUNT
+    FROM CUSTOMER_ALL
+    GROUP BY CATEGORY
+),
+CTE2 AS (
+    SELECT *,
+           DENSE_RANK() OVER (ORDER BY AVG_AMOUNT DESC) AS RN
+    FROM CTE
+)
+SELECT CATEGORY, AVG_AMOUNT
+FROM CTE2
+WHERE RN = 1;
+
+
+-- 10. Display cumulative order amount in ascending order of amount
+WITH CTE AS (
+    SELECT ORDERID, CNAME, PRODUCT, AMOUNT,
+           SUM(AMOUNT) OVER (
+               ORDER BY AMOUNT ASC, ORDERID ASC
+               ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+           ) AS CUMULATIVE_AMOUNT
+    FROM CUSTOMER_ALL
+)
+SELECT *
+FROM CTE
+ORDER BY AMOUNT ASC, ORDERID ASC;
