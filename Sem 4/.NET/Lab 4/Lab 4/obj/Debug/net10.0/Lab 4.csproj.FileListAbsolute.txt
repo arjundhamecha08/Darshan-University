@@ -1,0 +1,48 @@
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\appsettings.Development.json
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\appsettings.json
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Lab 4.staticwebassets.runtime.json
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Lab 4.staticwebassets.endpoints.json
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Lab 4.exe
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Lab 4.deps.json
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Lab 4.runtimeconfig.json
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Lab 4.runtimeconfig.dev.json
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Lab 4.dll
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Lab 4.pdb
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Microsoft.OpenApi.dll
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.csproj.AssemblyReference.cache
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.AssemblyInfoInputs.cache
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.AssemblyInfo.cs
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.csproj.CoreCompileInputs.cache
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.MvcApplicationPartsAssemblyInfo.cs
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.MvcApplicationPartsAssemblyInfo.cache
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\scopedcss\scopedcss.cache
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\scopedcss\bundle\Lab 4.styles.css
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\compressed\dmf4fzllh0-{0}-rjdcloqhyr-rjdcloqhyr.gz
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\compressed\3esx0o7rhi-{0}-93x4cprvaw-93x4cprvaw.gz
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\compressed\row5kyqmj1-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\compressed\1lmmziy4wd-{0}-s4lgjzma9z-s4lgjzma9z.gz
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\staticwebassets.build.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\staticwebassets.development.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\swae.build.ex.cache
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.csproj.Up2Date
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.dll
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\refint\Lab 4.dll
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.pdb
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\Lab 4.genruntimeconfig.cache
+E:\.NET\Lab 4\Lab 4\obj\Debug\net10.0\ref\Lab 4.dll
+E:\.NET\Lab 4\Lab 4\bin\Debug\net10.0\Scalar.AspNetCore.dll

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Wkc9VXu+SwE=",
+  "success": true,
+  "projectFilePath": "E:\\.NET\\Lab 4\\Lab 4\\Lab 4.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.16\\microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\scalar.aspnetcore\\3.6.0\\scalar.aspnetcore.3.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}

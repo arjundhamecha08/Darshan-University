@@ -1,0 +1,16 @@
+E:\.NET\Lab_2\Lab_2\bin\Debug\net10.0\Lab_2.exe
+E:\.NET\Lab_2\Lab_2\bin\Debug\net10.0\Lab_2.deps.json
+E:\.NET\Lab_2\Lab_2\bin\Debug\net10.0\Lab_2.runtimeconfig.json
+E:\.NET\Lab_2\Lab_2\bin\Debug\net10.0\Lab_2.runtimeconfig.dev.json
+E:\.NET\Lab_2\Lab_2\bin\Debug\net10.0\Lab_2.dll
+E:\.NET\Lab_2\Lab_2\bin\Debug\net10.0\Lab_2.pdb
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\Lab_2.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\Lab_2.AssemblyInfoInputs.cache
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\Lab_2.AssemblyInfo.cs
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\Lab_2.csproj.CoreCompileInputs.cache
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\Lab_2.dll
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\refint\Lab_2.dll
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\Lab_2.pdb
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\Lab_2.genruntimeconfig.cache
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\ref\Lab_2.dll
+E:\.NET\Lab_2\Lab_2\obj\Debug\net10.0\Lab_2.csproj.Up2Date
